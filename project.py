@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+# Importing the random file to use random.shuffle
+
 import random
 
 # Creating the questions in lists and dictionaries
