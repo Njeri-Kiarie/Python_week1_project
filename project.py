@@ -66,6 +66,3 @@ elif percentage_score >= 55:
 else:
     print(percentage_score, "%")
     print("Try Again")
-=======
-print("Hello world")
->>>>>>> 2873a471dbe5bab4dfc6a45b85209a15f77a1e8d
